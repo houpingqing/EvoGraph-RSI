@@ -2,11 +2,11 @@
 
 视频问答智能体的策略自进化实验。冻结视觉语言模型，利用已记录的多视角概率、开发集标签和独立验证视频，自动选择检索视角、图像布局、选项顺序及融合规则。测试折仅用于最终评估。
 
-本仓库只包含 Python 源码、配置、测试及文档。默认运行无需联网、GPU 或原视频。真实实验需要单独的观测数据包，或使用自己的数据和推理服务生成观测。代码不包含模型权重、数据、论文或已生成的结果。
+本目录包含 EvoGraph-RSI 的完整 Python 源码、配置、测试及文档。默认离线验证无需联网、GPU 或原视频，配合仓库根目录提供的匿名观测数据 [`../evidence`](../evidence) 即可完整复现论文全部结果；也可按第 4 节使用原视频与本地推理服务从零采集。代码不含模型权重、原视频或题干原文。
 
 ## 1. 安装与快速启动
 
-建议 Python 3.11 或 3.12。从仓库根目录运行以下命令。Windows PowerShell 环境可用
+建议 Python 3.11 或 3.12。从 `EvoGraph-RSI-code` 目录运行以下命令（若刚克隆仓库，请先执行 `cd EvoGraph-RSI-code`）。Windows PowerShell 环境可用
 
 ```powershell
 python -m venv .venv
@@ -23,12 +23,12 @@ Linux 或 macOS 将激活命令换为 `source .venv/bin/activate`。如果不方
 
 ## 2. 从保存的观测复现实验
 
-将独立的 `EvoGraph-RSI-evidence.zip` 解压到仓库根目录，解压后应有 `evidence/evo.npz` 和 `evidence/evo_v2.npz`，或通过参数指定实际的 evidence 目录。数据包不随源码发布。没有该数据包时，可以使用第 4 节的原视频流程。请勿把观测文件提交到公开仓库。
+本仓库的根目录已提供匿名化观测目录 [`../evidence`](../evidence)（含 `evo.npz`、`evo_v2.npz`、`mme_sm.json.gz`、`lvb3600.json.gz` 与 SHA-256 校验和）。在 `EvoGraph-RSI-code` 目录下直接运行即可复现论文全部结果：
 
 ```bash
-python -m evograph loop --evidence evidence --rounds 8
-python -m evograph replay --evidence evidence
-python -m evograph transfer --evidence evidence
+python -m evograph loop --evidence ../evidence --rounds 8
+python -m evograph replay --evidence ../evidence
+python -m evograph transfer --evidence ../evidence
 ```
 
 | 命令 | 作用 | 主要输出 |
@@ -111,6 +111,6 @@ python -m evograph.transfer.prepare --target both
 python -m evograph.transfer.evaluate --target both
 ```
 
-## 5. 提交仓库
+## 5. 目录分工与仓库说明
 
-仅将本目录作为 GitHub 仓库。忽略清单已排除常用缓存、私有数据、模型和生成结果。首次提交前用 `git status --short` 检查待提交文件。课程报告、绘图工具、观测数据和已生成表格放在独立交付包中。
+本目录（`EvoGraph-RSI-code/`）承载可执行代码与测试；仓库根目录配套提供 [`../README.md`](../README.md)（快速评审验证指引）、[`../evidence/`](../evidence/)（1.37 MB 匿名观测数据包与校验和）及 [`../results/`](../results/)（真实三折 8 轮迭代轨迹与论文统计 CSV）。模型权重与原视频文件均不纳入仓库。

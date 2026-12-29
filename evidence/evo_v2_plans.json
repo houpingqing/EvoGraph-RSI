@@ -1,0 +1,281 @@
+{
+  "fast_gen1": [
+    {
+      "test": 0,
+      "program": {
+        "base": [
+          1,
+          21
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "linear"
+        },
+        "esc": null
+      },
+      "dev_hits": 210,
+      "gate_hits": 213
+    },
+    {
+      "test": 1,
+      "program": {
+        "base": [
+          19,
+          21
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "geom"
+        },
+        "esc": null
+      },
+      "dev_hits": 215,
+      "gate_hits": 209
+    },
+    {
+      "test": 2,
+      "program": {
+        "base": [
+          19,
+          21
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "linear"
+        },
+        "esc": null
+      },
+      "dev_hits": 212,
+      "gate_hits": 209
+    }
+  ],
+  "fast_gen2": [
+    {
+      "test": 0,
+      "program": {
+        "base": [
+          1,
+          21
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "linear"
+        },
+        "esc": null
+      },
+      "dev_hits": 210,
+      "gate_hits": 213
+    },
+    {
+      "test": 1,
+      "program": {
+        "base": [
+          19,
+          21
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "geom"
+        },
+        "esc": null
+      },
+      "dev_hits": 215,
+      "gate_hits": 209
+    },
+    {
+      "test": 2,
+      "program": {
+        "base": [
+          19,
+          21
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "linear"
+        },
+        "esc": null
+      },
+      "dev_hits": 212,
+      "gate_hits": 209
+    }
+  ],
+  "gen1": [
+    {
+      "test": 0,
+      "program": {
+        "base": [
+          19,
+          22
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "geom"
+        },
+        "esc": null
+      },
+      "dev_hits": 212,
+      "gate_hits": 214
+    },
+    {
+      "test": 1,
+      "program": {
+        "base": [
+          19,
+          22
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "geom"
+        },
+        "esc": null
+      },
+      "dev_hits": 214,
+      "gate_hits": 214
+    },
+    {
+      "test": 2,
+      "program": {
+        "base": [
+          1,
+          22
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "linear"
+        },
+        "esc": null
+      },
+      "dev_hits": 212,
+      "gate_hits": 215
+    }
+  ],
+  "gen2": [
+    {
+      "test": 0,
+      "program": {
+        "base": [
+          19,
+          22
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "geom"
+        },
+        "esc": {
+          "pair": [
+            16,
+            17
+          ],
+          "tau": 1.01,
+          "w_esc": 0.3
+        }
+      },
+      "dev_hits": 212,
+      "gate_hits": 216
+    },
+    {
+      "test": 1,
+      "program": {
+        "base": [
+          19,
+          22
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "geom"
+        },
+        "esc": null
+      },
+      "dev_hits": 214,
+      "gate_hits": 214
+    },
+    {
+      "test": 2,
+      "program": {
+        "base": [
+          1,
+          22
+        ],
+        "rules": [],
+        "agg": {
+          "w": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "gamma": 0.0,
+          "mode": "linear"
+        },
+        "esc": null
+      },
+      "dev_hits": 212,
+      "gate_hits": 215
+    }
+  ]
+}

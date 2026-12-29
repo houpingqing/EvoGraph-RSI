@@ -1,0 +1,7 @@
+benchmark,method,n,correct,acc,avg_calls,avg_tokens,avg_latency_ms,short_acc,medium_acc
+Video-MME Short+Medium,first_1read,1800,1070,59.44,1.0,1194.6,1925.1,62.44,56.44
+Video-MME Short+Medium,fixed_3read,1800,1230,68.33,3.0,4302.2,5934.6,68.67,68.0
+Video-MME Short+Medium,cross_3read,1800,1245,69.17,3.0,4319.7,5937.0,69.89,68.44
+Video-MME Short+Medium,evograph_v1_2read,1800,1271,70.61,2.0,3122.9,4007.6,72.0,69.22
+Video-MME Short+Medium,evograph_v2_fast,1800,1315,73.06,2.0,5252.7,5657.2,74.56,71.56
+Video-MME Short+Medium,evograph_v2_pro,1800,1339,74.39,2.0,11439.7,10702.2,77.33,71.44

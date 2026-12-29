@@ -1,0 +1,11 @@
+track,seed,acc,correct,fold0,fold1,fold2,bases,modes
+evograph_v2_fast,19122026,69.56,626,67.33,68.0,73.33,"[19,21];[19,21];[1,21]",linear;geom;linear
+evograph_v2_fast,202601,69.56,626,70.33,69.33,69.0,"[19,21];[1,21];[1,21]",linear;linear;linear
+evograph_v2_fast,202602,69.44,625,70.33,68.0,70.0,"[1,21];[19,21];[19,21]",linear;geom;linear
+evograph_v2_fast,202603,69.89,629,70.0,71.0,68.67,"[1,21];[1,21];[19,21]",linear;linear;linear
+evograph_v2_fast,202604,69.78,628,69.67,67.67,72.0,"[19,21];[1,21];[19,21]",linear;linear;linear
+evograph_v2_pro,19122026,70.33,633,67.33,70.0,73.67,"[19,22];[19,22];[14,22]",geom;geom;geom
+evograph_v2_pro,202601,70.22,632,71.0,70.0,69.67,"[19,22];[19,22];[1,22]",geom;geom;linear
+evograph_v2_pro,202602,70.44,634,72.0,68.67,70.67,"[19,22];[19,22];[1,22]",geom;geom;linear
+evograph_v2_pro,202603,70.11,631,69.33,72.33,68.67,"[19,22];[19,22];[19,21]",geom;geom;linear
+evograph_v2_pro,202604,70.44,634,70.0,69.0,72.33,"[19,22];[19,22];[1,22]",geom;geom;linear

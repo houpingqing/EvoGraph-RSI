@@ -1,0 +1,56 @@
+{
+  "manifest_base": {
+    "source": "f92898241e4886653b23cfd011c1c7d5cb256bccaf43ca312f5c947df558b447",
+    "model": "Qwen3.5-9B Q4_K_M",
+    "views": [
+      "first",
+      "fixed_fwd",
+      "fixed_rev",
+      "sem_rev",
+      "fine4_sem_fwd",
+      "fine4_sem_rev",
+      "fine9_sem_fwd",
+      "fine9_sem_rev",
+      "burst16_near_fwd",
+      "burst16_sem_rev",
+      "story16_sem_fwd",
+      "opt4_fine9_rev"
+    ],
+    "flags": [
+      "temporal",
+      "global_view",
+      "detail",
+      "speech",
+      "counting",
+      "text_rich",
+      "lexical_peak",
+      "visual_peak",
+      "static",
+      "long_query",
+      "fine_peak_strong",
+      "burst_dense_cues",
+      "option_spread_high"
+    ]
+  },
+  "manifest_hd": {
+    "source": "e5bf2dbc8c7182e894e80e82974d504ff877134ef7a7a79307b89afd53011203",
+    "model": "Qwen3.5-9B Q4_K_M",
+    "views": [
+      "opt4_hd_fwd",
+      "opt4_hd_rev",
+      "fixed_hd_fwd",
+      "burst16_hd_rev"
+    ]
+  },
+  "manifest_text": {
+    "source": "6a1d0baf852969a1c9dfb986131f9d49ac51bd8266569603516896c3f1121261",
+    "model": "Qwen3.5-9B Q4_K_M",
+    "views": [
+      "text2k_sem_fwd",
+      "text2k_sem_rev"
+    ]
+  },
+  "sha256": "4db7ba8b51636cfded1b332a02048f4ab6c0dba0a0b8ff9bfef2593f606c5d5a",
+  "requests": 16200,
+  "prompt_tokens": 32671967
+}

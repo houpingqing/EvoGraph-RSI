@@ -1,0 +1,30 @@
+{
+  "views": [
+    "first",
+    "fixed_fwd",
+    "fixed_rev",
+    "sem_rev",
+    "fine4_sem_fwd",
+    "fine4_sem_rev",
+    "fine9_sem_fwd",
+    "fine9_sem_rev",
+    "burst16_near_fwd",
+    "burst16_sem_rev",
+    "story16_sem_fwd",
+    "opt4_fine9_rev",
+    "opt4_hd_fwd",
+    "opt4_hd_rev",
+    "fixed_hd_fwd",
+    "burst16_hd_rev",
+    "text2k_sem_fwd",
+    "text2k_sem_rev",
+    "opt4_fine9_fwd",
+    "dual2x2_fixed_fwd",
+    "dual2x2_opt4_fwd",
+    "dual2x2_opt4_rev",
+    "mi8_opt4_rev"
+  ],
+  "sha256": "c89e4c277cc825b0af0e7eba3456dfaa23c0831d7948cceba43164552787d956",
+  "requests": 20700,
+  "prompt_tokens": 51174437
+}

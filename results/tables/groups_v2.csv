@@ -1,0 +1,13 @@
+task,n,first_1read,fixed_3read,cross_3read,evograph_v1_cv,evograph_v2_fast_cv,evograph_v2_pro_cv,evograph_v2_pro_consensus
+Action Reasoning,180,56.67,65.56,67.22,68.89,71.11,70.0,72.22
+Action Recognition,63,44.44,61.9,58.73,68.25,63.49,65.08,68.25
+Attribute Perception,27,77.78,66.67,74.07,70.37,77.78,85.19,81.48
+Counting Problem,48,43.75,41.67,45.83,43.75,33.33,39.58,37.5
+Information Synopsis,163,77.91,84.66,87.12,86.5,87.12,87.12,86.5
+OCR Problems,14,50.0,57.14,57.14,64.29,50.0,71.43,78.57
+Object Reasoning,240,60.83,67.5,65.42,68.33,70.42,69.17,70.0
+Object Recognition,54,48.15,57.41,59.26,57.41,57.41,62.96,64.81
+Spatial Perception,3,33.33,66.67,66.67,33.33,66.67,66.67,66.67
+Spatial Reasoning,11,72.73,72.73,72.73,72.73,100.0,100.0,100.0
+Temporal Perception,6,16.67,33.33,33.33,33.33,33.33,50.0,50.0
+Temporal Reasoning,91,41.76,49.45,42.86,54.95,62.64,62.64,61.54

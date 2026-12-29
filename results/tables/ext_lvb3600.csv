@@ -1,0 +1,7 @@
+benchmark,method,n,correct,acc,avg_calls,avg_tokens,avg_latency_ms
+LongVideoBench-3600s,first_1read,564,289,51.24,1.0,1273.5,1483.6
+LongVideoBench-3600s,fixed_3read,564,308,54.61,3.0,5373.8,4963.5
+LongVideoBench-3600s,cross_3read,564,316,56.03,3.0,5377.8,4985.5
+LongVideoBench-3600s,evograph_v1_2read,564,310,54.96,2.0,4104.3,3444.9
+LongVideoBench-3600s,evograph_v2_fast,564,329,58.33,2.0,6232.4,4877.3
+LongVideoBench-3600s,evograph_v2_pro,564,327,57.98,2.0,12419.4,9046.0
