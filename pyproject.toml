@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evograph-rsi"
+version = "2.0.0"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "Pillow>=10,<14"]
+readme = "README.md"
+description = "Feedback-driven harness search for long-video QA"
+
+[project.scripts]
+evograph = "evograph.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["evograph*"]
+
+[tool.setuptools.package-data]
+"evograph.config" = ["*.json"]
