@@ -1,0 +1,71 @@
+{
+  "version": "CV-1",
+  "unit": "video",
+  "split_seed": 19122026,
+  "k": 3,
+  "role_rotation": "audit=i, develop=(i+1)%3, gate=(i+2)%3",
+  "frames": 48,
+  "read": 9,
+  "base": [
+    "uniform",
+    "flat",
+    "scene",
+    "link",
+    "hybrid"
+  ],
+  "other": [
+    "question",
+    "clip",
+    "mmr",
+    "sub_only",
+    "mute"
+  ],
+  "ablations": [
+    "no_time",
+    "no_event",
+    "no_recur",
+    "no_term",
+    "no_walk",
+    "no_cover",
+    "no_div"
+  ],
+  "graph_editor": "Choose one unused hybrid mutation per round, three rounds. Inherit the best on development utility from the proposed mutations. The route is gated separately.",
+  "controller": "8 rounds, 6 shortlisted patches; validation accuracy nondecreasing and utility improvement > 0.001. Rotate candidate display deterministically.",
+  "controls": [
+    "initial scene",
+    "one round",
+    "best single fixed",
+    "best global cascade",
+    "uniform+flat",
+    "hybrid+link",
+    "forced second",
+    "one read",
+    "edited-only",
+    "replace edited by hybrid",
+    "greedy",
+    "no_history",
+    "no_gate",
+    "random shortlist seeds 0..4"
+  ],
+  "metrics": [
+    "accuracy",
+    "macro domain",
+    "macro task",
+    "Brier",
+    "ECE10",
+    "calls",
+    "tokens",
+    "video block bootstrap 95%, 10000 samples",
+    "paired video sign-flip, Holm over primary"
+  ],
+  "primary": [
+    "scene",
+    "flat",
+    "hybrid",
+    "dual_fixed",
+    "dev_best",
+    "greedy"
+  ],
+  "reader": "Qwen3.5-4B GGUF Q4_K_M. No previous answers reused. For each (question, ordered frame IDs, reader modality) evaluate once, share with all methods. Bank does not use gold labels.",
+  "exposure": "The pilot used the same corpus. New out-of-fold estimates are internal comparisons, not independent confirmation."
+}
